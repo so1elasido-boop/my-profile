@@ -1,0 +1,32 @@
+body {
+    background-color:#FFF6B8;
+    background-image: repeating-linear-gradient(transparent 0 39px, #8DB8A2 39px 40px);
+    margin: 0;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+ol{
+    list-style: none;
+    padding:0;
+    display: flex;
+    justify-content: center;
+}
+li{
+    margin: 10px;
+}
+li a {
+  display: block;
+  border: 1px solid black;
+  padding: 20px 30px;
+  color: black;
+  text-decoration: none;
+  border-radius: 50px;
+  background-color:#FFF6B8;
+}
+img{
+    border-radius: 12px;
+}
